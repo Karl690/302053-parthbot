@@ -1,0 +1,26 @@
+<SOAP-ENV:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:clr="http://schemas.microsoft.com/soap/encoding/clr/1.0" SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<SOAP-ENV:Body>
+<SOAP-ENC:Array SOAP-ENC:arrayType="xsd:string[20]">
+<item id="ref-2">110148</item>
+<item id="ref-3">REDUCER ASSY, HARMONIC DRIVE, WXK14-50, ASSEMBLY</item>
+<item id="ref-4">ZiLOG </item>
+<item id="ref-5">Supplier Part#</item>
+<item id="ref-6">https://item.taobao.com/item.htm?spm=a1z09.2.0.0.50522e8dxIOzuD&#38;id=41008342394&#38;_u=n2qbsa748a1c</item>
+<item href="#ref-4"/>
+<item id="ref-7">Supplier Part#</item>
+<item id="ref-8">URL</item>
+<item href="#ref-4"/>
+<item id="ref-9">Manufacture part#</item>
+<item id="ref-10">Mfg URL</item>
+<item href="#ref-4"/>
+<item id="ref-11">Alt MFG Part# 2</item>
+<item id="ref-12">Mfg URL</item>
+<item id="ref-13">-</item>
+<item id="ref-14">-</item>
+<item id="ref-15">-</item>
+<item id="ref-16">0</item>
+<item id="ref-17">1</item>
+<item id="ref-18">1</item>
+</SOAP-ENC:Array>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>

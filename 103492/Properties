@@ -1,0 +1,26 @@
+<SOAP-ENV:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:clr="http://schemas.microsoft.com/soap/encoding/clr/1.0" SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<SOAP-ENV:Body>
+<SOAP-ENC:Array SOAP-ENC:arrayType="xsd:string[20]">
+<item id="ref-2">103492</item>
+<item id="ref-3">eng hr motor cover, nema 17, big tree can motor</item>
+<item id="ref-4">GIFFORD ENG</item>
+<item id="ref-5">102115</item>
+<item id="ref-6">URL</item>
+<item id="ref-7">ZiLOG </item>
+<item id="ref-8">Supplier Part#</item>
+<item id="ref-9">URL</item>
+<item href="#ref-7"/>
+<item id="ref-10">Manufacture part#</item>
+<item id="ref-11">Mfg URL</item>
+<item href="#ref-7"/>
+<item id="ref-12">Alt MFG Part# 2</item>
+<item id="ref-13">Mfg URL</item>
+<item id="ref-14">-</item>
+<item id="ref-15">-</item>
+<item id="ref-16">-</item>
+<item id="ref-17">0</item>
+<item id="ref-18">1</item>
+<item id="ref-19">1</item>
+</SOAP-ENC:Array>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>

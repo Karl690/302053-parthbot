@@ -1,0 +1,26 @@
+<SOAP-ENV:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:clr="http://schemas.microsoft.com/soap/encoding/clr/1.0" SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<SOAP-ENV:Body>
+<SOAP-ENC:Array SOAP-ENC:arrayType="xsd:string[20]">
+<item id="ref-2">200303-50</item>
+<item id="ref-3">Screw, M3x50mm, Socket Cap, SS</item>
+<item id="ref-4">ZiLOG </item>
+<item id="ref-5"></item>
+<item id="ref-6">http://www.mcmaster.com</item>
+<item id="ref-7">taobao</item>
+<item id="ref-8">-</item>
+<item id="ref-9">https://detail.tmall.com/item.htm?id=17869127342&#38;skuId=39702375231&#38;areaId=440300&#38;user_id=748895996&#38;cat_id=2&#38;is_b=1&#38;rn=1d78202e2550aa3988f4fa0fc07049c3</item>
+<item id="ref-10">York Industries</item>
+<item id="ref-11">-</item>
+<item id="ref-12">-</item>
+<item href="#ref-10"/>
+<item id="ref-13">-</item>
+<item id="ref-14">-</item>
+<item href="#ref-5"/>
+<item href="#ref-5"/>
+<item id="ref-15">1.557</item>
+<item id="ref-16">0</item>
+<item id="ref-17">1</item>
+<item id="ref-18">1</item>
+</SOAP-ENC:Array>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
